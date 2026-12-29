@@ -16,6 +16,7 @@ I'm Arnav Thakur, a B.Tech AI & Data Science student. This repo tracks my daily 
 ## Progress
 
 - [x] [Day 1](Python/Day-01): variables, conditions and loops
-- [ ] [Day 2](Python/Day-02): lists, tuples, sets and dictionaries
+- [x] [Day 2](Python/Day-02): lists, tuples, sets and dictionaries
+- [ ] Day 3: functions and modules
 
 I'm also practising DSA daily.
