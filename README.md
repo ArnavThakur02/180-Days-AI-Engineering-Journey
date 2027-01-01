@@ -18,6 +18,7 @@ I'm Arnav Thakur, a B.Tech AI & Data Science student. This repo tracks my daily 
 - [x] [Day 1](Python/Day-01): variables, conditions and loops
 - [x] [Day 2](Python/Day-02): lists, tuples, sets and dictionaries
 - [x] [Day 3](Python/Day-03): functions and modules
-- [ ] Day 4: file handling and JSON
+- [x] [Day 4](Python/Day-04): file handling and JSON
+- [ ] Day 5: exception handling
 
-  I'm also practising DSA daily.
+I'm also practising DSA daily.
