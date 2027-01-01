@@ -1,0 +1,12 @@
+[
+    {
+        "amount": 2500.0,
+        "category": "clothes",
+        "description": "for new year"
+    },
+    {
+        "amount": 2700.0,
+        "category": "education",
+        "description": "for books"
+    }
+]
